@@ -1,0 +1,282 @@
+@media (max-width:1024px) {
+    .heros-3{
+        max-width: 45rem;
+    }
+
+    .heros-4 h1 {
+        max-width: 40rem;
+    }
+
+
+
+
+} 
+
+@media  (max-width:790px)  {
+    .heros-1-left-buttons {
+        flex-direction: column;
+        row-gap: 1.5rem;
+    }
+    .heros-1-button-1 , .heros-1-button-2{
+        background-color: red;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }.heros-1-button-1 a , .heros-1-button-2 a{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+   .heros-1{
+    flex-direction: column;
+    row-gap: 2rem;
+    justify-content: center;
+    align-items: center;
+   }.heros-1-left{ 
+    justify-content: center;
+
+    max-width: 100%;
+   }.heros-1-right{
+    max-width: 100%;
+    justify-content: initial;
+   }
+
+
+   .heros-2-cards-grid{
+    grid-template-columns: repeat(2,1fr);
+   }
+
+
+   .heros-2-button {
+        width: 100%;
+   }.heros-2-button a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+   }
+
+
+   .heros-3-buttons {
+    width: 100%;
+    flex-direction: column;
+    row-gap: 1.5rem;
+}
+.heros-3-button-1 , .heros-3-button-2{
+    background-color: red;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-3-button-1 a , .heros-3-button-2 a{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+   .heros-4-grid{
+    grid-template-columns: repeat(2,1fr);
+   }
+
+
+
+
+
+   .heros-6-box{
+    padding: 2rem;
+   }
+
+
+
+   .heros-6-buttons {
+    width: 100%;
+    flex-direction: column;
+    row-gap: 1.5rem;
+}
+.heros-6-button-1 , .heros-6-button-2{
+    background-color: red;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-6-button-1 a , .heros-6-button-2 a{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+   .heros-7-grid{
+    grid-template-columns: repeat(2,1fr); 
+    row-gap: 2.5rem;
+   }
+
+
+   .heros-8-wraper{
+    padding-bottom: 3.5rem;
+   }.heros-8{
+    row-gap: 6rem;
+   }
+
+
+   .heros-9-box{
+        padding: 6rem 4rem 31rem 4rem;
+        background-position: right;
+
+   } 
+
+
+   .heros-9-buttons {
+    width: 100%;
+    flex-direction: column;
+    row-gap: 1.5rem;
+}
+.heros-9-button-1 , .heros-9-button-2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-9-button-1 a{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+   .footer{
+    display: none;
+   }
+
+   .last-footer-2-upper{
+    flex-wrap: wrap;
+    justify-content: flex-start;
+   }
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:640px) {
+    .heros-1-right-vedio-bg video {
+        transform: scale(1.9);
+    }
+    .heros-1 h1 {
+        max-width: 100%;
+    }
+    .heros-2-cards-grid{
+        grid-template-columns: repeat(1,1fr);
+       }
+    .heros-2-card {
+        max-width: 100%;
+    }   
+
+
+    .heros-4-grid{
+        grid-template-columns: repeat(1,1fr);
+       }
+
+
+
+
+
+    /* .heros-6-buttons {
+        width: 100%;
+        flex-direction: column;
+        row-gap: 1.5rem;
+    }
+    .heros-6-button-1 , .heros-6-button-2{
+        background-color: red;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }.heros-6-button-1 a , .heros-6-button-2 a{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    } */
+
+    .heros-6-box{
+        flex-direction: column;
+    }.heros-6-box-left{
+        max-width: 100%;
+    }.heros-6-box-right{
+        max-width: 100%;
+    }
+    .heros-6-box-right-img{
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .heros-7-grid{
+        grid-template-columns: repeat(1,1fr);
+    }.heros-7-card{
+        max-width: 100%;
+        align-items: center;
+    }.heros-7-img{
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+
+
+    .heros-8-grid{
+        grid-template-columns: repeat(1,1fr);
+        row-gap: 1rem;
+    }.heros-8-card p {
+        align-self: flex-start;
+    }
+    .heros-8-img{
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+
+    /* .heros-9-buttons {
+        width: 100%;
+        flex-direction: column;
+        row-gap: 1.5rem;
+    }
+    .heros-9-button-1 , .heros-9-button-2{
+        background-color: red;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }.heros-9-button-1 a , .heros-9-button-2 a{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    } */
+
+    .heros-9-box {
+        padding-bottom: 35rem;
+    }
+
+    .last-footer{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        row-gap: 2rem;
+       
+    }
+
+}

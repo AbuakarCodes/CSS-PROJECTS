@@ -1,0 +1,191 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;
+} 
+header{
+    height: 8rem;
+    width: 100%; 
+    background-color: black; 
+    display: flex; 
+    align-items:  center; 
+    justify-content: center;
+}.menu {
+    color: whitesmoke; 
+    position: absolute;
+    left: 4%; 
+    font-size: 1.5rem;
+}.logo-background {
+    height: 8rem;
+    width: 16rem; 
+    /* background-color: blueviolet; */
+}
+.logo {
+    height: 100%;
+    width: 100%; 
+    background-image: url("cocacola_logo_PNG8.png"); 
+    background-size: contain; 
+    background-repeat: no-repeat; background-position: center;
+}
+.nav-part-2 {
+    display: flex; 
+    align-items:  center;
+}.nav-part-2 a {
+    text-decoration: none;
+    color: white; 
+    margin-right: 2rem; 
+    font-size: 1.5rem; 
+    position: relative; 
+    left: 1rem;
+}.serch i{
+    font-size: 1.7rem;
+    position: absolute;
+    right: 4%; 
+} 
+
+.main-content {
+    height: calc(100% - 8rem); 
+    width: 100%; 
+    background-color: black; 
+    display: flex;
+}#part-1 {
+    height: 80%;
+    width: 30.3%; 
+    background-color: black; 
+    padding-left: 7%;
+    /* padding-top: 7%; */ 
+    position: relative;
+    top: 10rem;
+    
+}#part-1 h1 {
+    font-size: 4.9rem;  
+    color: whitesmoke;
+   
+}
+span {
+    color: #E61A27;
+    font-weight: 500;
+}.cursive {
+    color:#E61A27; 
+    font-family: cursive;
+} 
+#part-1 pre { 
+    position: relative; 
+    top: 1rem; 
+    right: 4rem; 
+    color: whitesmoke; 
+    font-family: cursive;
+} button {
+    position: relative; 
+    top: 3rem; 
+    height: 4rem;
+    width: 12rem; 
+    border-radius: 2rem; 
+    border: none; 
+    color: whitesmoke; 
+    background-color: #E61A27;
+    font-size: 1.2rem;
+}button i {
+    position: relative; 
+    right: 8px;
+}
+.heart {
+    color: red; 
+    position: absolute; 
+    right: 40%;
+}.heart i {
+    font-size: 2rem;
+}
+#part-2 {
+    height: 100%;
+    width: 23.3%; 
+    position: relative; 
+    left: 3rem;
+    /* background-color: teal; */
+}.img-background { 
+    position: relative; 
+    top: 5%;
+    height: 85%; 
+    width: 100%; 
+    /* background-color: palevioletred;  */ 
+    background-image: url("coca-cola-background.jpg"); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: 25%;
+    border-top-left-radius: 19rem; 
+    border-top-right-radius: 19rem; 
+    filter: blur(3px);
+
+}.coke-background {
+    height: 49rem;
+    width: 24rem; 
+    position: absolute; 
+    bottom: 1%; 
+    right: 2rem;
+ }
+ .coke-img {  
+     width: 100%;
+    height:100%;
+    background-image: url("coca-cola-glass-bottle-removebg.png"); 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    background-position: center;   
+} 
+#part-3 { 
+    position: absolute; 
+    right: 0;
+    height: 86.5%;
+    width: 33.5%; 
+    /* background-color: rgb(12, 49, 168); */
+}.decripition h1{ 
+    margin-top: 50%;
+    width: 21rem;
+    margin-left: 30%;
+    color: whitesmoke;  
+    opacity: .3;
+    border-bottom: 2px solid #474747; 
+}.icon i {
+    color: #E61A27; 
+    opacity: 2; 
+    position: relative;
+    left: 7rem; 
+    font-size: 1.5rem;
+}.nutrients h1{ 
+    margin-top: 1rem;
+    width: 21rem;
+    margin-left: 30%;
+    color: whitesmoke;  
+    opacity: .3;
+    border-bottom: 2px solid #474747; 
+}.nutrients i {
+    color: #E61A27; 
+    opacity: 2; 
+    position: relative;
+    left: 9rem;
+}
+.ingredients {
+    
+    margin-top: 1rem;
+    width: 21rem;
+    margin-left: 30%;
+    color: whitesmoke; 
+}p {
+    margin-top: 1rem;
+    width: 21rem;
+    margin-left: 30%;
+    color: whitesmoke;  
+    font-family: cursive; 
+    opacity: .5;
+}.scrollbar {
+    opacity: .3;
+    margin-top: 7rem;
+    width: 21rem;
+    margin-left: 30%;
+    color: whitesmoke; 
+    font-size: 2.5rem; 
+}.scrollbar i {
+    color: #E61A27;
+}

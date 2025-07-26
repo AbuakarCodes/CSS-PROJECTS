@@ -1,0 +1,179 @@
+
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;  
+    font-family: 'Libre Bodoni', serif;
+}.bg-contanior {
+    background: rgb(21,149,145);
+background: linear-gradient(83deg, rgba(21,149,145,1) 13%, rgba(21,103,149,1) 67%, rgba(247,240,208,1) 100%);
+    height: 100%;
+    width: 100%; 
+    color: white;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+
+}.left {
+    height: 40rem;
+    width: 30rem; 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}.left h1 {
+    font-size: 5rem;
+}.right p {
+    font-size: 3rem;
+}
+.right {
+    height: 40rem;
+    width: 50rem; 
+    display: grid;
+    gap: .3rem;
+    grid-template-columns: repeat(3 ,1fr); 
+    grid-template-rows: repeat(4 ,1fr);  
+}.box-1 p {
+    font-size: 1.3rem;
+}.box-2 p {
+    font-size: 1.3rem;
+}.box-3 p {
+    font-size: 1.3rem;
+}.box-4 p {
+    font-size: 1.3rem;
+}.box-5 p {
+    font-size: 1.3rem;
+}
+.box-6 p {
+    font-size: 1.3rem;
+}.box-7 p {
+    font-size: 1.3rem;
+}
+.box-1 {
+    grid-row: span 2;
+    background-image: url("images/waterfall.avif");
+    background-size: cover; 
+    background-position: top;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.box-1:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+}
+.box-2 {
+    background-image: url("images/hills.jpeg");
+    background-size: cover; 
+    background-position: center;
+    background-color: #8b8787;
+    background-blend-mode: hard-light;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2;
+}.box-2:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+}
+.box-3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("images/sunset.webp");
+    background-size: cover; 
+    background-position: top;   
+}.box-3:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+}
+.box-4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-row: span 2; 
+    background-image: url("images/rain.jpeg");
+    background-size: cover; 
+    background-position: top;
+}.box-4:hover {
+    cursor: pointer;
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+}
+.box-5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2;
+    background-image: url("images/mountain.jpeg");
+    background-size: cover; 
+    background-position: center;
+}.box-5:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+}
+.box-6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("images/tres.jpg");
+    background-size: cover; 
+    background-position: top;
+}.box-6:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+}
+.box-7 {
+    background-image: url("images/beach.jpeg");
+    background-size: cover; 
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2;
+}.box-7:hover {
+    background-position: bottom;
+    transition: all ease-in-out 1s;
+    cursor: pointer;
+} 
+
+
+@media  screen and (max-width:1000px) {
+.bg-contanior { 
+    height: 200%;
+    width: 100%;
+    background-image: none; 
+    background-color: aqua;
+    display: flex;
+    flex-direction: column; 
+    gap: 0; 
+}.left  {
+    height: 30%;
+    width: 100%;
+   width: 22rem;
+}
+.right {
+    height: 70%;
+    width: 100%; 
+    gap: 0;
+    background-color: black; 
+    grid-template-rows: repeat(7 ,1fr); 
+
+}.box {
+    grid-column: span 3; 
+    grid-row: span 1; 
+    height: auto; 
+
+    
+} 
+} 

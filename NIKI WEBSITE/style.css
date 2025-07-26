@@ -1,0 +1,259 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}html , body {
+    height: 100%;
+    width: 100%; 
+}
+*::-webkit-scrollbar {
+    display: none;
+}
+.nav-background {
+    height: 8rem;
+    width: 100%;
+    background-color: #D0D4D5; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-around; 
+    position: relative;
+}
+
+.logo-options img {
+    height: 2rem; 
+    margin-right: 15rem;
+} 
+.logo-options a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    margin-right: 2rem;
+} 
+.menu i { 
+    margin-right: 5rem;
+    font-size: 1.5rem;
+}
+.menu a {
+    text-decoration: none;
+} 
+
+/* MAIN-SECTION */
+
+.main-section {
+    height: 86.8%; 
+    width: 100%;
+    /* background-color:  #D0D4D5; */
+    background-color: aqua; 
+    display: flex;
+}
+.left {
+    height: 100%;
+    width: 35%;
+    background-color: #D0D4D5; 
+    padding: 10% 5%;
+}.left h1 {
+    font-size: 3.5rem;
+}.left p {
+    margin-top: 2rem;
+}button {
+    color: white;
+    background-color: black; 
+    padding: .7rem 2rem; 
+    border-radius: 1rem;
+    border-top-left-radius: 0;
+    margin-top: 2rem; 
+} 
+
+#right {
+    height: calc(100%-8rem); 
+    width: 65%;
+    background-color: #D0D4D5;
+    padding: 9% 5%;  
+    white-space: nowrap;
+    overflow-x: auto;  
+}.card-background {
+    height: 30rem;
+    width: 22rem; 
+    background-color: white;
+    position: relative; 
+    margin-right: 2rem; 
+    /* border-radius: 2rem; */ 
+    display: inline-block; 
+    box-shadow: 1px 1px 1px 1px rgba(20,20,20,0.4); 
+}.img-background {
+    height: 70%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+.img {
+    height: 100%;
+    width: 100%;
+    background-image: url("shoes-1.jpg"); 
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+h6 {
+    background-color: black;
+    color: white; 
+    width:10rem; 
+    font-size: 1rem;
+    padding: 15px 5px;
+    position: absolute;
+    right: 0; 
+    bottom: 13%;
+}.paragraph { 
+    position: absolute;
+    bottom: 0; 
+    right: 0;
+    background-color: #CFD3D4;
+    color: black; 
+    height: 4rem;
+    width:15rem; 
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+
+.card-background-t {
+    height: 30rem;
+    width: 22rem; 
+    background-color: white;
+    position: relative; 
+    margin-right: 2rem;
+    /* border-radius: 2rem; */
+    display: inline-block;
+    box-shadow: 1px 1px 1px 1px rgba(20,20,20,0.4);
+
+}.img-background-t {
+    height: 70%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+.img-t {
+    height: 100%;
+    width: 100%;
+    background-image: url("shoes-2.jpg"); 
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.h6-t {
+    background-color: black;
+    color: white; 
+    width:10rem; 
+    font-size: 1rem;
+    padding: 15px 5px;
+    position: absolute;
+    right: 0; 
+    bottom: 13%;
+}.paragraph-t{ 
+    position: absolute;
+    bottom: 0; 
+    right: 0;
+    background-color: #CFD3D4;
+    color: black; 
+    height: 4rem;
+    width:15rem; 
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+
+.card-background-three {
+    height: 30rem;
+    width: 22rem; 
+    background-color: white;
+    position: relative; 
+    margin-right: 2rem;
+    /* border-radius: 2rem; */
+    display: inline-block;
+    box-shadow: 1px 1px 1px 1px rgba(20,20,20,0.4);
+    box-shadow: 1px 1px 1px 1px rgba(20,20,20,0.4);
+
+}.img-background-three {
+    height: 70%;
+    width: 100%;
+    /* background-color: aqua; */
+
+}
+.img-three {
+    height: 100%;
+    width: 100%;
+    background-image: url("shoes-3.jpg"); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.h6-three {
+    background-color: black;
+    color: white; 
+    width:10rem; 
+    font-size: 1rem;
+    padding: 15px 5px;
+    position: absolute;
+    right: 0; 
+    bottom: 13%;
+}.paragraph-three { 
+    position: absolute;
+    bottom: 0; 
+    right: 0;
+    background-color: #CFD3D4;
+    color: black; 
+    height: 4rem;
+    width:15rem; 
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.card-background-four {
+    height: 30rem;
+    width: 22rem; 
+    background-color: white;
+    position: relative; 
+    margin-right: 2rem;
+    /* border-radius: 2rem; */
+    display: inline-block;
+    box-shadow: 1px 1px 1px 1px rgba(20,20,20,0.4);
+
+}.img-background-four {
+    height: 70%;
+    width: 100%;
+    /* background-color: aqua; */
+}.img-four {
+    height: 100%;
+    width: 100%;
+    background-image: url("shoes-4.jpg"); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.h6-four {
+    background-color: black;
+    color: white; 
+    width:10rem; 
+    font-size: 1rem;
+    padding: 15px 5px;
+    position: absolute;
+    right: 0; 
+    bottom: 13%;
+}.paragraph-four { 
+    position: absolute;
+    bottom: 0; 
+    right: 0;
+    background-color: #CFD3D4;
+    color: black; 
+    height: 4rem;
+    width:15rem; 
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

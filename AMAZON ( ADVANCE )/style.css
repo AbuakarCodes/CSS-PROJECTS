@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;
+}
+
+                                /* utilitie classes */
+
+.border-hover:hover {
+    border: .1rem solid white;
+}                                
+                                /* utilitie classes */
+
+header a {
+    color: white;
+    font-weight: 600;
+}
+header{
+    height: 6rem;
+    width: 100%; 
+   
+}.header-1{
+    height: 60%;
+    /* width: 40%; */
+    background-color: #131921; 
+    display: flex;
+    align-items: center; 
+    /* justify-content: center; */
+    padding: 0.3rem 1rem 0.3rem 1rem; 
+
+}
+.logo{
+    height: 100%;
+    width: 8rem;
+    background: wheat;
+}.dilivery {
+    height: 100%;
+    width: 6rem;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column; 
+    margin-left: 1rem;
+}
+.input-section{
+    height: 100%;
+    width: 60rem;
+    background-color: green;
+    display: flex;
+    margin-left: 1rem; 
+    border-radius: .2rem;
+
+}.all-input  {
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: inherit;
+    width: 3rem;
+    border-radius: inherit;
+   
+}
+.serch {
+   /* background-color: yellowgreen; */
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100%;
+   width: 3rem;
+   border-radius: inherit;
+   
+}.serch i {
+    font-size: 2rem;
+}
+
+input {
+    outline: none; 
+    width: 100%; 
+    padding-left: .5rem ;
+    font-size: 1.3rem;
+}.another-header {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* background-color: red; */
+}.sing-in{
+    display: flex;
+    flex-direction: column;
+}.order{
+    display: flex;
+    flex-direction: column;
+}.cart {
+    display: flex;
+    
+}
+
+
+.header-2{
+    height: 40%;
+    width: 100%;
+    background-color: #232F3E;
+    display: flex;
+    align-items: center;
+
+}

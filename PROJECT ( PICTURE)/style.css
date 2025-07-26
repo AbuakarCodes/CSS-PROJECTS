@@ -1,0 +1,105 @@
+*{ 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%; 
+    height: 100%;   
+}#main{ 
+    display: flex;
+    height: 100%;
+    width: 100%;
+    background-color: black; 
+}#left{ 
+    position: relative;
+    width: 40%;
+    height: 100%;
+    background-color: white;
+}#right{
+    width: 60%;
+    height: 100%; 
+    background-color: lightgreen;
+}#topright{ 
+    display: flex;
+    width: 100%; 
+    height: 50%; 
+    background-color:black;
+}#firsttopright{
+    width: 50%; 
+    height: 100%; 
+    background-image: url("1 folower.PNG"); 
+    background-size: cover; 
+    background-position: center;
+}#secondtopright{
+    width: 50%; 
+    height: 100%; 
+    background-image: url("orange.avif"); 
+    background-size: cover; 
+    background-position: center;
+}
+#bottomright{
+    width: 100%; 
+    height: 50%; 
+    background-image: url("tree.jpg");
+    background-size: cover; 
+    background-position: bottom;
+}#lnav{ 
+    display: flex; 
+    justify-content: space-between;
+    width: 100%; 
+    padding: 20px 30px;
+}#rnav a{
+    margin-right: 20px; 
+    text-decoration: none; 
+    color: black; 
+    font-size: 20px; 
+} 
+#rnav{
+    display: flex; 
+    align-items: center;
+}
+#rnav i { 
+    color: red;
+}#left #textcenter{
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%,-50%);
+}#textcenter h1{
+    font-size: 90px; 
+}#textcenter p{ 
+    opacity: 0.6; 
+    font-size: 15px; 
+    margin-top: 30px;
+}#textcenter a {
+    text-decoration: none; 
+    color: black; 
+    font-size: 22px; 
+    position: relative; 
+    top: 30px; 
+    border-bottom: 2px solid rgb(189, 172, 172);
+}#rnav  :hover {
+    color: red; 
+}#textcenter  :hover{ 
+    color: rgb(201, 1, 201);
+} 
+#back-icon{
+    position: relative; 
+    top: 12px;
+}
+@media(max-width : 1000px){
+    #main{
+        flex-direction: column;
+    } 
+    #main #left{ 
+        width: 100%;
+    } 
+    #main #right{ 
+        width: 100%;
+    } 
+}
+
+
+

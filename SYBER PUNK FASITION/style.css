@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}html , body {
+    height: 100%;
+    width: 100%; 
+} 
+header {
+    height: 7rem  ;  
+    width:100%; 
+    background-color: black; 
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+}.logo  a { 
+    text-decoration: none;
+    color: #CC2B15;  
+    font-family:  cursive; 
+    font-size: 2rem; 
+    font-weight: 700; 
+} .menu a{
+    color: whitesmoke;
+    text-decoration: none; 
+    font-size: 1.5rem; 
+    text-transform: uppercase; 
+    margin-right: 3rem;
+}.eng a {
+    color: whitesmoke;
+    text-decoration: none; 
+    font-size: 1.5rem; 
+}
+.cart i {
+    font-size: 1.5rem;
+} 
+
+
+
+.contant-section{
+    width: 100%; 
+    height: calc(100% - 7rem); 
+    background-color: black; 
+    display: flex;
+}.part-1 {
+    height: 100%;
+    width: 37%;
+    /* background-color: teal;  */
+    padding-left: 5%;  
+}.part-1 h1 {
+    font-size: 4rem; 
+    color: whitesmoke; 
+    position: absolute; 
+    left: 17%; 
+    font-family: Arial, Helvetica, sans-serif;
+}.closer  { 
+    position: absolute; 
+    left: 20%; 
+    margin-top: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4rem; 
+    font-weight: 9000px;
+}.you-think {  
+    position: absolute; 
+    left: 9%; 
+    margin-top: 8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4rem; 
+    font-weight: 1000; 
+    color: whitesmoke;
+}
+.img-flex {
+    display: flex;
+}
+.img-background {
+    height: 16rem;
+    width: 13rem;
+    background-color: #CC2B15; 
+    position: absolute;
+    bottom: 8%;
+}.img { 
+    height: 100%;
+    width: 100%;
+    background-image: url("Capture.PNG"); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center;
+}span{
+    color: #CC2B15;
+}
+.text-flex {
+    display: flex; 
+    flex-direction: column;
+}.text-flex a {
+    position: relative;
+    top:655px; 
+    margin-left: 220px; 
+    color: white; 
+    text-decoration: none; 
+}
+.new {
+    position: absolute;
+    bottom:26%; 
+    margin-left: 11.5%; 
+    color: white;
+    font-size: 1.7rem;
+}.spring {
+    position: absolute;
+    bottom:23%; 
+    margin-left: 11.5%; 
+    color: white;
+    font-size: 1.7rem;
+}
+
+.part-2 {
+    height: 100%;
+    width: 30%;   
+}.img-background-2 {
+    height: 91%;
+    width: 100%;
+    background-color: aquamarine;
+}.img-2 {
+    height: 100%;
+    width: 100%;
+    background-image: url("main-img.PNG"); 
+    background-size: cover; 
+    background-position: top;
+}
+
+
+
+
+
+
+
+
+
+
+.part-3 {
+    height: 100%;
+    width: 35%; 
+    padding-right: 5%; 
+    display: flex; 
+    justify-content: center; 
+    /* background-color: gold; */
+}.special {
+    color: white;
+    font-size: 1.7rem; 
+    font-weight: 900;
+    position: relative; 
+    top: 17.5%; 
+}.spring-3 {
+    color: white;
+    font-size: 1.7rem;
+    font-weight: 900; 
+    position: relative; 
+    top: 17%;
+}.nex {
+    color: whitesmoke; 
+    position: relative; 
+    top: 25%;
+    font-size: 1.7rem;
+    font-weight: 900; 
+}
+.img-background-3 {
+    height: 16rem;
+    width: 13rem;
+    background-color: #CC2B15; 
+    position: relative; 
+    top: 20%;
+}.img-3 { 
+    height: 100%;
+    width: 100%;
+    background-image: url("third-img.PNG"); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center;
+}.crown i {
+    position: absolute; 
+    bottom: 10%; 
+    right: 5%; 
+    font-size: 5rem;
+}
+
+
+
+
+
+
+
+

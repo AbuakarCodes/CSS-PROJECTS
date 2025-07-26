@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} html , body {
+    height: 100%;
+    width: 100%; 
+    font-family: "lato" , sans-serif; 
+    color: #666;
+    line-height: 1.8em;
+    font-weight: 400;
+} 
+.f-background{ 
+    background-attachment: fixed;
+    background-image: url("asset\ 0.png"); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.section-one p {
+    margin-top: 1rem;
+}
+.section-one {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center; 
+   padding: 2.5rem 4rem;
+   text-align: center;
+}.paralex-ewbsite {
+    padding: 1rem;
+    background-color: #313534; 
+    font-size: 2rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.s-background { 
+    background-attachment: fixed;
+    background-image: url("asset\ 1.png"); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.section-two p {
+    margin-top: 1rem;
+}
+.section-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    padding: 2.5rem 4rem;
+    background-color:  #282e34; 
+    color: white;
+    text-align: center;
+}.paralex-ewbsite-2 {
+    padding: 1rem;
+    text-align: center;
+    background-color: #313534; 
+    font-size: 2rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.t-background { 
+    background-attachment: fixed;
+    background-image: url("asset\ 2.png"); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.paralex-ewbsite-3 {
+    padding: 1rem;
+    text-align: center;
+    background-color: #313534; 
+    font-size: 2rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}.paralex-ewbsite-4 {
+    padding: 1rem;
+    text-align: center;
+    background-color: #282e34; 
+    font-size: 2rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}

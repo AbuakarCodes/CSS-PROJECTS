@@ -1,0 +1,30 @@
+*{
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box;
+}body{
+    background-image: url("background.avif"); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+}#navbar{
+    height: 80px; 
+    width: 100%; 
+    background-color: rgb(255, 255, 255 ,0.1); 
+    display: flex; 
+    justify-content: center; 
+    backdrop-filter: blur(10px); 
+    border-bottom: solid 2px rgb(255, 255, 255, .2);
+}a{
+    color: white; 
+    text-decoration: none; 
+    font-size: 25px; 
+    margin-top: 25px; 
+    margin-left: 50px;
+}#home{
+    margin-left: 1100px;
+} a:hover{
+    color:red;
+}
+
+
+

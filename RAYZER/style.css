@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;
+}header {
+    height: 4rem;
+    width: 100%;
+    background-color: black;
+    border-bottom: .3rem solid #247a15;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    padding-left: 20%;
+    padding-right: 20%;
+}header a {
+    color: rgb(194, 191, 191);
+    font-size: 1.2rem;
+}header a:hover{
+    color: white;
+}
+.logo {
+    height: 70%;
+    width: 4rem;
+    background-image: url("images/razer-ths-logo.svg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}.head {
+    height: 3rem;
+    width: 100%;
+    background-color: #555555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.head P {
+    color: white;  
+}.heros-1 {
+    height: 79vh;
+    width: 100%;
+    background-image: url("images/Capture.PNG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 10px solid #555555 ;
+}

@@ -1,0 +1,53 @@
+body{  
+    background-image: url("Capture.PNG");
+    background-size: cover;
+}
+ #header{
+    height: 80px; 
+    width: 70%; 
+    background-color: yellowgreen; 
+    border: black 2px solid; 
+    border-radius: 30px; 
+    margin-left: 15%; 
+}#subwaydiv{
+    display: inline-block;
+}#subwaylink{
+    height: 100px;
+    display: inline-block; 
+    height: 20px; 
+    width: 200px;
+    margin-top: 20px; 
+   
+}#home{
+    color: yellow;
+    display: inline-block; 
+    margin-left: 300px;
+   
+}#events{
+    display: inline-block;
+    margin-left: 30px;
+}#shope{
+    display: inline-block; 
+    margin-left: 30px;
+}#more{
+    display: inline-block; 
+    margin-left: 30px;
+
+}#media{
+    display: inline-block; 
+    margin-left: 30px;
+
+}#contact{
+    display: inline-block; 
+    margin-left: 30px;
+}#membership{ 
+    display: inline-block; 
+    border:2px yellow solid; 
+    background-color: yellow;
+    border-width: 10px;
+    border-radius: 20px; 
+    margin-left: 30px;
+ 
+    
+
+}

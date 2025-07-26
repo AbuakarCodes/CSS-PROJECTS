@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;
+}
+@media screen and (max-width:991px) {
+    .header-anchors {
+        display: none;
+    }
+    .first-heros-2 img {
+        max-width: 100%;
+    }.example-card-grid {
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+    }
+
+}
+
+
+
+@media screen and (max-width:767px) {
+    .secondary-btn{
+        width: 100%;
+    }
+    .first-heros{
+        display: flex;
+        flex-direction: column-reverse;
+    }.first-heros-1 {
+        max-width: 100%;
+        text-align: center;
+        margin-top: 2rem;
+    }.card-section-grid {
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+    }
+    .images-heros{
+        flex-direction: column;
+        justify-content: center;
+    }.images-heros-1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }.images-heros-2 {
+        max-width: 100%;
+        margin-top: 1rem;
+    }.example-card-section{
+        margin-top: 2rem;
+    }.footer-1{
+        grid-template-columns: repeat(1,1fr);
+        align-items: center;
+    }.footer-anchors{
+        align-items: center;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+}
+
+
+
+@media screen and (max-width:476px) {
+
+    .card-section-grid {
+        grid-template-columns: repeat(1,1fr);
+    }.example-card-grid {
+        grid-template-columns: repeat(1,1fr);
+
+    }
+}
+

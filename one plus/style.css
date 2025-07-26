@@ -1,0 +1,309 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}html , body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+header {  
+    height: 3.5rem;
+    width: 100%;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    justify-content: space-between;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}.first-anchor {
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    height: 100%;
+    width: 29rem;
+    justify-content: space-evenly;
+}.first-anchor a {
+    color: black; 
+    font-size: 1.1rem; 
+    /* background-color: gray; */
+}
+.logo  {
+    background-image: url("images/OnePlus_Logo.png");
+    background-size: contain; 
+    background-repeat: no-repeat;
+    /* background-color: green; */
+    height: 100%;
+    width: 11rem; 
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    justify-content: space-evenly;
+}.logo p {
+    color: #F50514; 
+    font-size: 1.3rem; 
+    font-weight: 900;
+}
+.second-anchor {
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    justify-content: space-evenly;
+    height: 100%;
+    width: 15rem;
+}.second-anchor a {
+    color: black; 
+    font-size: 1.1rem; 
+} 
+.heros-1 {
+    height: 70%;
+    width: 100%;
+    background-image: url("images/hero-1.webp");
+    background-size: cover;
+    background-position: center; 
+}.heros-1-text {
+    display: flex;
+    flex-direction: column;  
+    position: relative; 
+    display: inline-block;
+    top: 3rem; 
+    left: 3rem;
+}.heros-1-text h5 {
+    color: white; 
+    font-size: 1.2rem;
+}.heros-1-text h1 {
+    color: white;
+    font-size: 3rem;
+}.heros-1-text p {
+    color: white;
+    font-size: 1.2rem; 
+    position: relative; 
+    top: 25rem;
+    height: 2rem;
+    width: 9rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    background-color: white;
+    color: black;
+    border-radius: .2rem;
+}.heros-1-text p:hover{
+    background-color: rgb(129, 129, 129); 
+    cursor: pointer;
+}
+
+.heros-2 { 
+    margin-top: 2rem;
+    height: 50%;
+    width: 100%;
+    padding-left:1rem ;
+    padding-right: 1rem;
+    display: flex;
+}.heros-2-section-left {
+    height: 100%;
+    width: 40%;
+}.heros-2-section-left {
+    display: flex;
+    flex-direction: column;
+}.heros-2-section-left h5 {
+    color: black;
+    font-size: 1.4rem;
+}.heros-2-section-left h1  {
+    font-size: 4rem;
+    font-weight: 500;    
+}.heros-2-section-left p { 
+    height: 3rem;
+    width: 11rem;
+    font-size: 1.3rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    background-color: black;
+    color: white;
+    border-radius: .2rem; 
+    position: relative;
+    top: 15.5rem;
+}.heros-2-section-left p:hover {
+    cursor: pointer;
+}
+.heros-2-section-right { 
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    height: 100%;
+    width: 60%;
+    background-image: url("images/heros-2.webp");
+    background-position: center;
+    background-size: cover;
+}
+.heros-3 {
+    height: 50%;
+    width: 100%;
+    margin-top: 2rem;
+    padding-left:1rem ;
+    padding-right: 1rem;
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+}
+.heros-3-card-1 {
+    height: 100%;
+    width: 50%;
+ 
+    display: flex; 
+
+}.left-card-1{
+    height: 100%;
+    width: 60%;
+ 
+}.left-card-1 h1 {
+    font-size: 3rem;
+}.left-card-1 h4{
+    font-size: 1.3rem;
+    margin-top: 2rem;
+
+}.left-card-1 h5 {
+    height: 2.5rem;
+    width: 9rem;
+    font-size: 1.3rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    background-color: black;
+    color: white;
+    border-radius: .2rem; 
+    position: relative;
+    top: 10rem;
+}
+.right-card-1{
+    height: 100%;
+    width: 40%;
+   background-image: url("images/caerd-1.webp");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center;
+} 
+
+.heros-3-card-2 {
+    height: 100%;
+    width: 50%;
+}.heros-3-card-2 {
+    height: 100%;
+    width: 50%;
+ 
+    display: flex; 
+
+}
+.left-card-2{
+    height: 100%;
+    width: 60%;
+ 
+}.left-card-2 h1 {
+    font-size: 3rem;
+}.left-card-2 h4{
+    font-size: 1.3rem;
+    margin-top: 2rem;
+
+}.left-card-2 h5 {
+    height: 2.5rem;
+    width: 9rem;
+    font-size: 1.3rem;
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    background-color: black;
+    color: white;
+    border-radius: .2rem; 
+    position: relative;
+    top: 10rem;
+}
+.right-card-2{
+    height: 100%;
+    width: 40%;
+   background-image: url("images/card-2.webp");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center;
+} 
+
+.right-card-3{
+    height: 100%;
+    width: 40%;
+   background-image: url("images/card-3.webp");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: top;
+}.right-card-4{
+    height: 100%;
+    width: 40%;
+   background-image: url("images/card-4.webp");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: top;
+}
+
+.heros-4 {
+    height: 50%;
+    width: 100%;
+    padding-left:1rem ;
+    padding-right: 1rem; 
+    display: flex; 
+}.heros-4-left {
+    padding-top: 6rem;
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column; 
+    padding-right: 1rem;
+}.heros-4-left h4 {
+    font-size: 1.4rem;
+}.heros-4-left h1 {
+    font-size: 2.4rem;
+}
+.heros-4-right {
+    height: 100%;
+    width: 70%;
+    background-image: url("images/heros4.webp");
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    
+} 
+
+footer {
+    height: 40%;
+    width: 100%;
+    background: rgb(0,255,222);
+    background: radial-gradient(circle, rgba(0,255,222,1) 0%, rgba(0,144,142,1) 38%, rgba(1,1,15,1) 100%);
+    margin-top: 1rem; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}footer h1 {
+    font-size: 10rem; 
+    color:black;
+} 
+
+
+
+
+
+@media (max-width:472px) { 
+
+header a{
+    display: none;
+   }
+.heros-1 {
+    width: 100%; 
+    height: 80%;
+    background-size: cover;
+}.heros-1 h1 {
+    font-size: 2rem;
+} .heros-1 p {
+    position: absolute;
+    top: 5rem; 
+    height: 2rem;
+    width: 9rem;
+}
+}

@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}html,body{
+    width: 100%;
+    height: 100%;
+}
+#heading  h1 { 
+    color: white;
+    position: relative;
+    top: 10rem;
+    display: flex;
+    justify-content: center;
+}
+body{
+    background: linear-gradient(to right, #155799, #159957); 
+    color: whitesmoke; 
+}
+form{
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    position: relative; 
+    top: 30%;
+}#contanior{
+    height :25.625rem; 
+    width: 50rem; 
+    background-color: rgba(11, 15, 13, 0.125); 
+    border: solid 1px rgba(255, 255, 255, 0.125);
+    border-radius: 1rem; 
+    backdrop-filter: blur(1rem); 
+}h2{
+    margin-top: 1.25rem; 
+    margin-left: 45%; 
+}p{
+    opacity: 0.4;
+    margin-top: 1.25rem; 
+    margin-left: 35%; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}#username{
+    margin-top: 1.25; 
+    margin-left: 30px;
+}#inputusername{
+    margin-top: 20px; 
+    margin-left: 30px;
+
+}#inputusername input{
+    height: 40px; 
+    width: 95%; 
+    border-radius: 5px;
+}#password{
+    margin-top: 20px; 
+    margin-left: 30px;
+}#inputpassword{
+    margin-top: 5px; 
+    margin-left: 30px; 
+}#inputpassword input{
+    height: 40px; 
+    width: 95%; 
+    border-radius: 5px;
+}#checkbox{ 
+    margin-top: 20px;
+    margin-left: 30px;     
+}
+#forgotpassword{
+    text-decoration: none; 
+    position: relative; 
+    margin-left: 62%; 
+    color:blue;
+}#login{ 
+    position: relative;
+    top: 20px; 
+    height: 40px; 
+    width: 92%; 
+    border-radius: 5px; 
+    margin-left: 30px; 
+    color: whitesmoke;
+    font-size: 20px; 
+    background-color: black;
+}#notanumber{
+    display: inline-block; 
+    margin-top: 40px; 
+    margin-left: 40%;
+}#regesterhere{
+    display: inline-block;
+}#regesterhere a {
+    text-decoration: none; 
+    color: blue;
+} 
+@media screen and ( max-width: 600px) { 
+    form{
+        width: 25rem;
+    }
+}
+@media screen and ( max-width: 400px) { 
+    form{
+        height: 20rem;
+    }
+}

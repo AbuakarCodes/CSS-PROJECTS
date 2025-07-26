@@ -1,0 +1,238 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}*::-webkit-scrollbar {
+    display: none;
+}
+html ,body {
+    height: 100%;
+    width: 100%;
+}a {
+    text-decoration: none;
+    color: black;
+}html {
+    scroll-behavior: smooth;
+  }
+header {
+    height: 3.5rem;
+    width: 100%;
+    background-color: #009E5F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 100;
+}.header-1 {
+    background-image: url("images/7up-logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 8rem;
+    width: 8rem;
+    position: relative;
+    top: 2rem;
+   left: 2rem;
+}
+.header-2  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.header-2 a {
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-right: 1.5rem;
+}.header-2 a:hover{
+    color: black;
+    transition-duration: .3s;
+}.heros-1 {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+}.heros-1-left {
+    height: 100%;
+    width: 30%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}.heros-1-left-upper { 
+    padding-top: 2rem;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-1-left-upper-img {
+    height: 70%;
+    width: 100%;
+   background-image: url("images/heros-1-left.jpg");
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center; 
+}
+.heros-1-left-lower {
+    height: 30%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    /* background-color: aqua; */
+}.heros-1-left-lower-content{
+    display: flex;
+    flex-direction: column; 
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    bottom: 8rem;
+}.heros-1-left-lower-content h1 {
+    color: #009E5F;
+    font-size: 2.5rem;
+}
+.heros-1-left-lower-content  a{  
+    position: relative;
+    left: 2.6rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    height: 3rem;
+    width: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #009E5F; 
+    margin-top: 1rem;
+    border: #009E5F 3px solid ;
+}.heros-1-left-lower-content  a:hover{
+    background-color: #009E5F; 
+    color: white;
+    transition:ease-in;
+}
+
+.heros-1-right {
+    height: 100%;
+    width: 70%;
+    background-image: url("images/heros-1-right.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.heros-2 {
+    height: 110vh;
+    width: 100vw;
+    background-image: url("images/heros-2.jpg");
+    background-size: cover;
+}.heros-2-content {
+    height: 10%;
+    width: 30%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 15rem;
+    top: 19rem;
+}.heros-2-content h1 {
+    font-size: 4rem;
+    color: white;
+}span {
+    font-size: 5rem;
+}.heros-2-content p {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.heros-3 {
+    height: 80vh;
+    width: 100vw;
+    background-image: url("images/heros-3.jpg");
+    background-position: center;
+    background-size: contain;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-3 p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 7rem;
+    width: 25rem;
+    color: white;
+    font-size: 3rem;
+    font-weight: 900;
+    background-color: #FE5887;
+    cursor: pointer;
+}.heros-3 p:hover {
+    transform: scale(1.1);
+    transition-duration: .6s;
+}
+.heros-4 {
+    height: 80vh;
+    width: 100vw;
+    background-image: url("images/heros-4.webp");
+    background-position: center;
+    background-size: contain;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-4 p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 7rem;
+    width: 25rem;
+    color: white;
+    font-size: 3rem;
+    font-weight: 900;
+    background-color: #c6e273;
+    cursor: pointer;
+}.heros-4 p:hover {
+    transform: scale(1.1);
+    transition-duration: .6s;
+}
+.heros-5 {
+    height: 80vh;
+    width: 100vw;
+    background-image: url("images/heros-5.jpg");
+    background-position: center;
+    background-size: contain;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.heros-5 p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 7rem;
+    width: 25rem;
+    color: white;
+    font-size: 3rem;
+    font-weight: 900;
+    background-color: #C064AC;
+    cursor: pointer;
+}.heros-5 p:hover {
+    transform: scale(1.1);
+    transition-duration: .6s;
+}.last-heros {
+    height: calc(100vh - 3.5rem);
+    width: 100%;
+    background-image: url("images/last-heros.webp");
+    background-size: cover;
+    background-position: center;
+}.end-img-text {
+    height:40rem;
+    width:40rem;
+    background-image: url("images/Capture.PNG");
+    background-size: contain;
+    background-position: center; 
+    position: relative;
+    left: 59rem;
+    top: 8rem;
+}
